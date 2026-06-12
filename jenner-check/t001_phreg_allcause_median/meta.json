@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_phreg_allcause_median",
+  "source_file": "mainmodelscode_repository.sas",
+  "source_blob_sha": "a32f4e2cb6505a56956ea4fa8f1363886802f1e8",
+  "source_commit": "f6f3b0ac9d9209c4d0afab27dede273f92aaa0b8",
+  "tier": "real_data",
+  "notes": "Cox PH model (PROC PHREG with robust sandwich estimator, ID=county2) for all-cause mortality by walkability median50; external CWMB SAS dataset replaced with 20-row DATALINES mock preserving exact variable names and class reference levels from the study."
+}

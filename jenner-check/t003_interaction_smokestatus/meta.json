@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_interaction_smokestatus",
+  "source_file": "mainmodelscode_repository.sas",
+  "source_blob_sha": "a32f4e2cb6505a56956ea4fa8f1363886802f1e8",
+  "source_commit": "f6f3b0ac9d9209c4d0afab27dede273f92aaa0b8",
+  "tier": "real_data",
+  "notes": "Interaction effect modification analysis: DATA step creates binary smkcat from smokemiss and multiplied interaction terms (median50_smkcat, walk_sd1_smkcat, tertile_smkcat); PROC FREQ distribution check; PROC PHREG with covs(aggregate) for walkability x smoking interaction on all-cause mortality; external smokingstatus dataset replaced with 20-row DATALINES mock."
+}

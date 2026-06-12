@@ -1,0 +1,17 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA CWMB
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote CWMB (20 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PHREG data=CWMB
+
+NOTE: PROC PHREG spec written to: ./ods_output/phreg_basic.spec.json
+NOTE: PROC PHREG using Python wrapper

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-12T17:00:00Z",
+  "_captured_run_id": "r_019ebcf02ad57dc1816efb10e484363b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: PROC FREQ",
+    "NOTE: PROC PHREG data=smokingstatus"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

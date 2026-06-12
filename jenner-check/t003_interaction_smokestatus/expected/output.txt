@@ -1,0 +1,46 @@
+                                                   The FREQ Procedure
+
+                                          Cumulative    Cumulative
+smokemiss       Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+Ever_Smoker             9     45.00            9        45.00
+Never_Smoker           11     55.00           20       100.00
+
+                                    Cumulative    Cumulative
+smkcat    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+0                11     55.00           11        55.00
+1                 9     45.00           20       100.00
+                    The PHREG Procedure                     
+       Covariance Matrix: Sandwich (Robust) Estimator       
+
+Note                                                        
+------------------------------------------------------------
+COVSANDWICH option: using robust sandwich variance estimator
+
+              The PHREG Procedure              
+
+Criterion                                 Value
+----------------------  -----------------------
+Number of Observations                       20
+Number of Events                              9
+-2 LOG L                                  6.561
+Convergence Status      0 Converged (penalized)
+
+                                        Analysis of Maximum Likelihood Estimates                                         
+
+Parameter                 DF   Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+------------------  --------  ---------  --------------  ----------  ----------  ------------  ------------  ------------
+MEDIAN50_2                 1   -4.15078         0.60999     46.3036      <.0001         0.016         0.005         0.052
+SMKCAT_1                   1    4.19271         0.61614     46.3054      <.0001        66.202        19.789       221.478
+MEDIAN50_SMKCAT            1    4.19271         0.61614     46.3054      <.0001        66.202        19.789       221.478
+AGE                        1   -0.14337         0.07784      3.3926      0.0655         0.866         0.744         1.009
+RACECAT_HISPANIC           1    6.14150         1.84643     11.0632      0.0009       464.751        12.460     17334.330
+RACECAT_NH_BLACK           1    8.60637         2.01234     18.2910      <.0001      5466.384       105.875    282233.689
+EDUC_>HS                   1   -1.15260         0.57746      3.9840      0.0459         0.316         0.102         0.979
+MSTATUS_2                  1   -0.53617         0.44836      1.4301      0.2317         0.585         0.243         1.409
+ALCOHOL_2                  1    6.81062         0.77016     78.2010      <.0001       907.431       200.564      4105.574
+PRCNT_BLACK                1  -30.75909         6.50911     22.3307      <.0001         0.000         0.000         0.000
+FPL_RATIO                  1   -4.69823         1.04215     20.3238      <.0001         0.009         0.001         0.070
+FTPEVER_BASELINE_1         1   -6.05916         0.84596     51.3008      <.0001         0.002         0.000         0.012
+

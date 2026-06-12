@@ -1,0 +1,40 @@
+                                                   The FREQ Procedure
+
+                                     Cumulative    Cumulative
+Obesity    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+Alive             11     55.00           11        55.00
+Notob              4     20.00           15        75.00
+Obrel              5     25.00           20       100.00
+
+                                    Cumulative    Cumulative
+cause1    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+0                11     55.00           11        55.00
+1                 5     25.00           16        80.00
+2                 4     20.00           20       100.00
+              The PHREG Procedure              
+
+Criterion                                 Value
+----------------------  -----------------------
+Number of Observations                       20
+Number of Events                              9
+-2 LOG L                                  6.675
+Convergence Status      0 Converged (penalized)
+
+                                           Analysis of Maximum Likelihood Estimates                                           
+
+Parameter                 DF   Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL       95% Upper CL
+------------------  --------  ---------  --------------  ----------  ----------  ------------  ------------  -----------------
+MEDIAN50_2                 1   -5.27992        11.87742      0.1976      0.6567         0.005         0.000       65620609.527
+AGE                        1   -0.11125         0.44399      0.0628      0.8021         0.895         0.375              2.136
+RACECAT_HISPANIC           1    5.69449         7.56681      0.5663      0.4517       297.226         0.000      820288553.334
+RACECAT_NH_BLACK           1    8.95458         9.26974      0.9332      0.3340      7743.293         0.000   601645630908.089
+EDUC_>HS                   1   -1.72530         9.46238      0.0332      0.8553         0.178         0.000       20188523.861
+SMOKE_EVER_SMOKER          1    5.27992        11.87742      0.1976      0.6567       196.355         0.000  2530019898059.835
+MSTATUS_2                  1   -0.04615         4.67144      0.0001      0.9921         0.955         0.000           9042.607
+ALCOHOL_2                  1    6.73774         7.75805      0.7543      0.3851       843.652         0.000     3387069262.598
+PRCNT_BLACK                1  -30.48636        19.05073      2.5609      0.1095         0.000         0.000            946.136
+FPL_RATIO                  1   -4.85571         4.15288      1.3671      0.2423         0.008         0.000             26.677
+FTPEVER_BASELINE_1         1   -5.69590         5.89284      0.9343      0.3338         0.003         0.000            348.577
+
